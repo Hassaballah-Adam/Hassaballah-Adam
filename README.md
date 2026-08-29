@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hi, I'm Hassaballah Adam 👋
 
-<!--
-**Hassaballah-Adam/Hassaballah-Adam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Fellow @ The Knowledge House** — transitioning from 7+ years in healthcare 
+and human services into cloud security. Building hands-on AWS security engineering skills: 
+Terraform, IAM, GuardDuty, CloudTrail/Athena, Lambda, and container security.
 
-Here are some ideas to get you started:
+🎯 **Target role:** SOC Analyst / Cloud Security Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🏆 3rd place, Bloomberg x TKH Hackathon CTF (10+ teams)
+
+### 🛠️ Skills & Tools
+**Cloud & DevSecOps:** AWS (IAM, Lambda, GuardDuty, CloudTrail, ECR, CloudWatch), Terraform, 
+Linux, Python, Docker, GitHub Actions/CI-CD, tfsec/SAST  
+**Security Tools:** Nmap, Metasploit, Wireshark, Suricata, Sysmon, Kibana (SIEM), OSINT  
+**IT & Compliance:** ServiceNow, HIPAA, OPWDD, Windows/macOS troubleshooting
+
+### 📌 Featured Projects
+Check out my pinned repos below, including my Phase 2 capstone — a fully automated, 
+security-gated AWS cloud architecture built with **Terraform**, gated by a **GitHub Actions 
+CI/CD pipeline** running **tfsec** security scans on every change.
+
+### 📫 Links
+🔗 [LinkedIn](https://linkedin.com/in/hassaballah-adam-b37053168)  
+📄 [Resume](./Hassaballah_Adam_Resume.pdf)
